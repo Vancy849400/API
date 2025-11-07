@@ -3,20 +3,30 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Fetch API</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
-  <body>
-    <div>
+  <body class="flex items-center justify-center h-screen ">
+    <div class="text-center  rounded-2xl ">
+      <img
+        src=""
+        alt="pokeman"
+        id="pokemanSprites"
+        style="display: none"
+        class="w-50 h-50"
+      />
       <input
-        type="text"
+        type="search"
         name=""
         id="pokemanName"
         placeholder="Enter Pokeman Name"
+        class="border rounded p-1 mb-2 outline-none"
       />
-
-      <button onclick="getData()">Fetch Data</button><br />
+      <button class="bg-green-800 p-1 rounded text-white" onclick="getData()">
+        Fetch Data</button
+      ><br />
       <p style="color: red; display: none"></p>
-      <img src="" alt="pokeman" id="pokemanSprites" style="display: none" />
+      
     </div>
     <script src="index.js"></script>
   </body>
